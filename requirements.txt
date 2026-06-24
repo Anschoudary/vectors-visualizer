@@ -2,4 +2,3 @@ gradio
 sentence-transformers 
 plotly 
 pandas 
-scikit-learn

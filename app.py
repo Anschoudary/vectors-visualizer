@@ -1,9 +1,7 @@
 import gradio as gr
 from sentence_transformers import SentenceTransformer, util
 import plotly.graph_objects as go
-from sklearn.decomposition import PCA
 import numpy as np
-import pandas as pd
 
 # 1. Define a list of 30+ famous encoders (Hugging Face model IDs)
 # Categorized for variety: General purpose, Light/Fast, Heavy/Accurate, and Multilingual
